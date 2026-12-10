@@ -1,4 +1,4 @@
-name: Python CI
+name: Python Automation CI
 
 on:
   push:
@@ -9,24 +9,27 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  test-day02:
+    name: Test Day 2
     runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: day02
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v5
         with:
           python-version: "3.14"
 
       - name: Install dependencies
-        working-directory: projects/01-python-automation
         run: |
           python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
+          python -m pip install requests pytest
 
-      - name: Run automated tests
-        working-directory: projects/01-python-automation
+      - name: Run unit tests
         run: python -m pytest -v
