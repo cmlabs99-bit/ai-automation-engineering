@@ -80,3 +80,26 @@ jobs:
 
       - name: Run reliability tests
         run: python -m pytest -v
+
+  test-day05:
+    name: Test Day 5
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: day05
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Run Day 5 tests
+        run: python -m pytest -v

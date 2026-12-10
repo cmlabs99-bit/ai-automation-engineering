@@ -19,3 +19,6 @@ completed_tasks.json
 
 # Backups
 *-backup/
+
+# Day 5 generated reports
+/day05/reports/
