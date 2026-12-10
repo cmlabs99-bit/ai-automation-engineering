@@ -1,0 +1,21 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime output
+*.log
+completed_tasks.json
+
+# Backups
+*-backup/
