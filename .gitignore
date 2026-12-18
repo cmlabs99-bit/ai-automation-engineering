@@ -22,3 +22,11 @@ completed_tasks.json
 
 # Day 5 generated reports
 /day05/reports/
+
+# Day 6 API credentials
+.env
+.env.*
+!.env.example
+
+# Day 6 generated reports
+/day06/reports/
