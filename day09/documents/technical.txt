@@ -1,0 +1,18 @@
+Technical Support Guide
+
+Application Upload Issues
+
+If a file upload fails, check whether the file size
+exceeds the allowed limit.
+
+Supported file formats include PDF, PNG, and JPG.
+
+If the application crashes repeatedly during uploads,
+contact Technical Support.
+
+Application Performance
+
+If the application runs slowly, restart the application
+and verify the internet connection.
+
+If performance problems continue, submit a support ticket.
